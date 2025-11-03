@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: 'poppins', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("assets/images/bg.jpg");
+    background-position: center center;
+    background-size: max(1000px, 100vw);
+    background-repeat: no-repeat;
+    height: 70vh;
+    position: relative;
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.7;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    max-width: 60vw;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+}
+
+nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 50;
+}
+
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 18px;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 500;
+    font-size: 24px;
+    text-align: center;
+}
+
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(44, 41, 41);
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    background-color: rgba(189, 182, 182, 0.106);
+    color: white;
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 7px 111px 8px 14px;
+    font-weight: 600;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(23, 23, 23, 0.5);
+    color: white;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+.faq {
+    background-color: black;
+    color: white;
+    margin: auto;
+    padding: 34px;
+}
+
+.faqbox:hover{
+    background-color: rgb(134, 121, 121);
+}
+
+.faqbox {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(70, 62, 62);
+    color: white;
+    padding: 34px;
+    max-width: 60vw;
+    margin: 34px auto;
+    cursor: pointer;
+    font-size: 24px;
+    transition: all 1s ease-out;
+}
+footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+footer .questions{
+    padding: 34px 0px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+footer a{
+    color: white;
+    font-size: 14px;
+}
+
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.trending{
+    color: white;
+    padding: 30px;
+}
+
+.trending h2{
+    margin-left: 150px;
+    position: relative;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+
+
+
+
+.srcoll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 35px; 
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+    padding-left: 10px;
+    justify-content: center;
+}
+
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0.8;
+        transform: scale(1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    animation: fadeInScale 0.5s ease-out forwards; /* Example animation */
+    z-index: 10;
+}
+
+
+.movie-card {
+    position: relative;
+    display: inline-block;
+    margin: 0 10px;
+    z-index: 1;
+}
+
+.movie-card img {
+    width: 180px;
+    height: 270px;
+    border-radius: 10px;
+    object-fit: cover;
+    z-index: 2;
+    position: relative;
+}
+
+.movie-card .number {
+    position: absolute;
+    bottom: -10px;
+    left: -25px;
+    font-size: 100px;
+    font-weight: 900;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    z-index: 3;
+    opacity: 1;
+    transform: perspective(400px) rotateY(-15deg);
+    text-shadow:
+        4px 4px 10px rgba(0, 0, 0, 0.6),
+        -2px -2px 6px rgba(255, 255, 255, 0.3);
+    pointer-events: none;
+    font-family: 'Anton', sans-serif; 
+}
+
+.movie-card:hover .number {
+    transform: perspective(400px) rotateY(5deg) scale(1.02);
+}
+
+
+.more-reasons {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 50px 0;
+}
+
+.more-reasons h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    max-width: 85vw;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    padding-left: 20px;
+    font-family: 'Martel Sans', sans-serif;
+    font-weight: 700;
+}
+
+.reasons-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 85vw;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.reason-card {
+    background-color: #1A1527;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.reason-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.reason-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
+
+.reason-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #b3b3b3;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.reason-card i {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 80px;
+    color: rgba(255, 255, 255, 0.1);
+    opacity: 0.2;
+}
